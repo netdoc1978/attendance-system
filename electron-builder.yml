@@ -1,0 +1,38 @@
+appId: com.hospital.attendance-system
+productName: 医院职工考勤管理系统
+copyright: Copyright © 2026
+
+directories:
+  output: release3
+  buildResources: build
+
+files:
+  - dist/**/*
+  - electron/**/*
+  - package.json
+
+asar: true
+asarUnpack: []
+
+extraResources:
+  - from: dist/职工导入模板.xlsx
+    to: 职工导入模板.xlsx
+
+publish: null
+
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: dir
+      arch:
+        - x64
+  artifactName: ${productName}-${version}-win-${arch}.${ext}
+
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: 医院考勤系统
