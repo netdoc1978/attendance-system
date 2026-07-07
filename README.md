@@ -4,7 +4,7 @@
 
 **🌐 在线体验（Web 版）**：https://hospital-attendance.netlify.app
 
-**📦 Windows 桌面版（免安装）**：请在 [Releases](https://github.com/netdoc1978/attendance-system/releases) 下载 `*-win-x64.exe` 安装包
+
 
 ---
 
